@@ -1,0 +1,638 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Grace Ottosen's technology portfolio.">
+  <title>Grace Thompson | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="index.css">
+  <script src="index.js" defer></script>
+</head>
+
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+
+    <a class="brand" href="#home">
+      <span class="brand-mark">G<span>.</span></span>
+      <span>GRACE OTTOSEN</span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-links">
+      <a href="#work">Projects</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a class="nav-contact" href="#contact">Let's connect ↗</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero section-wrap" id="home">
+
+      <div class="hero-copy">
+
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          PORTFOLIO / 2026
+        </div>
+
+        <h1>
+          Building ideas<br>
+          into <span class="gradient-text">digital things.</span>
+        </h1>
+
+        <p class="hero-intro">
+          Hey, I'm Grace — a student developer who loves turning
+          creative ideas into useful, thoughtful web experiences.
+        </p>
+
+        <div class="hero-actions">
+
+          <a class="button button-primary" href="#work">
+            Explore my work ↓
+          </a>
+
+          <a class="text-link" href="#about">
+            A little about me ↗
+          </a>
+
+        </div>
+
+        <div class="hero-meta">
+          <span>WEB DEVELOPMENT</span>
+          <i></i>
+          <span>CREATIVE PROBLEM SOLVING</span>
+        </div>
+
+      </div>
+
+      <!-- CODE GRAPHIC -->
+
+      <div class="hero-art">
+
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+
+        <div class="code-card">
+
+          <div class="code-top">
+
+            <div class="window-dots">
+              <b></b>
+              <b></b>
+              <b></b>
+            </div>
+
+            <span>grace.portfolio.js</span>
+            <span class="code-top-icon">✳</span>
+
+          </div>
+
+          <div class="code-content">
+
+            <div><span class="line-no">01</span>
+              <span class="code-purple">const</span>
+              <span class="code-blue">developer</span> = {
+            </div>
+
+            <div><span class="line-no">02</span>
+              &nbsp;&nbsp;name: <span class="code-green">'Grace'</span>,
+            </div>
+
+            <div><span class="line-no">03</span>
+              &nbsp;&nbsp;curious: <span class="code-orange">true</span>,
+            </div>
+
+            <div><span class="line-no">04</span>
+              &nbsp;&nbsp;skills: [
+            </div>
+
+            <div><span class="line-no">05</span>
+              &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">'HTML'</span>,
+              <span class="code-green">'CSS'</span>,
+            </div>
+
+            <div><span class="line-no">06</span>
+              &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">'JavaScript'</span>
+            </div>
+
+            <div><span class="line-no">07</span>
+              &nbsp;&nbsp;],
+            </div>
+
+            <div><span class="line-no">08</span>
+              &nbsp;&nbsp;nextIdea: <span class="code-blue">keepBuilding</span>
+            </div>
+
+            <div><span class="line-no">09</span>};</div>
+
+            <div class="code-cursor"></div>
+
+          </div>
+
+          <div class="code-bottom">
+            <span><i></i> All systems creative</span>
+            <span>UTF-8&nbsp;&nbsp; JS</span>
+          </div>
+
+        </div>
+
+        <div class="floating-chip chip-top">
+          ✦ MADE WITH CURIOSITY
+        </div>
+
+        <div class="floating-chip chip-bottom">
+          ✳ ALWAYS LEARNING
+        </div>
+
+        <div class="hero-star star-one">✳</div>
+        <div class="hero-star star-two">✦</div>
+
+      </div>
+
+      <a class="scroll-cue" href="#work">
+        <span></span>
+        SCROLL TO EXPLORE
+      </a>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+
+    <section class="work-section section-wrap" id="work">
+
+      <div class="section-heading">
+
+        <div>
+          <div class="eyebrow">01 / SELECTED WORK</div>
+          <h2>Things I've <span class="gradient-text">made.</span></h2>
+        </div>
+
+        <p>
+          A collection of projects, experiments,
+          and ideas I've brought to life.
+        </p>
+
+      </div>
+
+
+      <!-- PROJECT FILTERS -->
+
+      <div class="filter-row">
+
+        <button class="filter-btn active" data-filter="all">
+          All projects <span>04</span>
+        </button>
+
+        <button class="filter-btn" data-filter="web">
+          Websites
+        </button>
+
+        <button class="filter-btn" data-filter="app">
+          Apps & tools
+        </button>
+
+        <button class="filter-btn" data-filter="school">
+          Coursework
+        </button>
+
+      </div>
+
+
+      <!-- PROJECT CARDS -->
+
+      <div class="project-grid">
+
+
+        <!-- PROJECT 1 -->
+
+        <article class="project-card featured"
+          data-category="app web"
+          data-project="movie">
+
+          <div class="project-visual movie-visual">
+
+            <div class="visual-label">
+              01 — PERSONAL PROJECT
+            </div>
+
+            <div class="movie-window">
+
+              <div class="movie-window-top">
+                <span>◉ CHOOSE MY MOVIE</span>
+                <span>☰</span>
+              </div>
+
+              <div class="movie-window-body">
+
+                <small>YOUR NEXT MOVIE NIGHT</small>
+
+                <strong>
+                  Can't decide<br>
+                  what to watch?
+                </strong>
+
+                <div class="movie-pills">
+                  <i>Watched</i>
+                  <i>Watchlist</i>
+                  <i>Random pick</i>
+                </div>
+
+                <div class="movie-cta">
+                  PICK FOR ME ↗
+                </div>
+
+              </div>
+
+            </div>
+
+            <div class="visual-orb"></div>
+
+          </div>
+
+          <div class="project-info">
+
+            <div>
+              <span class="project-type">WEB APP · JAVASCRIPT</span>
+
+              <h3>Choose My Movie Tracker</h3>
+
+              <p>
+                A movie organizer for tracking watched films,
+                building a watchlist, and choosing what to watch next.
+              </p>
+            </div>
+
+            <button class="project-open" data-open="movie">↗</button>
+
+          </div>
+
+        </article>
+
+
+        <!-- PROJECT 2 -->
+
+        <article class="project-card"
+          data-category="web school"
+          data-project="isle">
+
+          <div class="project-visual isle-visual">
+
+            <div class="visual-label">02 — WEBSITE DESIGN</div>
+
+            <div class="isle-sun"></div>
+
+            <div class="isle-title">
+              SOUL<br>
+              <em>of the</em><br>
+              ISLE
+            </div>
+
+            <div class="isle-caption">
+              A celebration of Irish music
+            </div>
+
+            <div class="isle-lines"></div>
+
+          </div>
+
+          <div class="project-info">
+
+            <div>
+              <span class="project-type">HTML · CSS · RESPONSIVE DESIGN</span>
+
+              <h3>Soul of the Isle</h3>
+
+              <p>
+                A music-focused website exploring Irish music,
+                its history, instruments, and artists.
+              </p>
+            </div>
+
+            <button class="project-open" data-open="isle">↗</button>
+
+          </div>
+
+        </article>
+
+
+        <!-- PROJECT 3 -->
+
+        <article class="project-card"
+          data-category="web school"
+          data-project="rafting">
+
+          <div class="project-visual rafting-visual">
+
+            <div class="visual-label">03 — COURSE PROJECT</div>
+
+            <div class="mountain mountain-back"></div>
+            <div class="mountain mountain-front"></div>
+
+            <div class="rafting-copy">
+              <small>FIND YOUR NEXT</small>
+              <strong>ADVENTURE.</strong>
+              <span>WHITE WATER RAFTING</span>
+            </div>
+
+            <div class="river"></div>
+
+          </div>
+
+          <div class="project-info">
+
+            <div>
+              <span class="project-type">HTML · CSS</span>
+
+              <h3>White Water Rafting</h3>
+
+              <p>
+                An outdoor adventure website highlighting
+                river trips and creating an inviting visitor experience.
+              </p>
+            </div>
+
+            <button class="project-open" data-open="rafting">↗</button>
+
+          </div>
+
+        </article>
+
+
+        <!-- PROJECT 4 -->
+
+        <article class="project-card"
+          data-category="web school"
+          data-project="book">
+
+          <div class="project-visual book-visual">
+
+            <div class="visual-label">04 — JAVASCRIPT PRACTICE</div>
+
+            <div class="book-stack">
+
+              <div class="book-cover">
+                <span>BOOK<br>REVIEWS</span>
+                <b>✦</b>
+                <small>READ · RATE · DISCOVER</small>
+              </div>
+
+              <div class="book-shadow"></div>
+
+            </div>
+
+            <div class="book-side-note">
+              A little corner<br>
+              for readers.
+            </div>
+
+          </div>
+
+          <div class="project-info">
+
+            <div>
+              <span class="project-type">JAVASCRIPT · DOM</span>
+
+              <h3>Book Review Page</h3>
+
+              <p>
+                A book review layout using JavaScript data
+                to display titles, descriptions, and cover art.
+              </p>
+            </div>
+
+            <button class="project-open" data-open="book">↗</button>
+
+          </div>
+
+        </article>
+
+      </div>
+
+      <p class="project-note">
+        ✳ These projects are a snapshot of what I've been learning and creating. More to come.
+      </p>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+      <div class="section-wrap about-grid">
+
+        <div>
+          <div class="eyebrow">02 / A LITTLE ABOUT ME</div>
+
+          <h2>
+            Curious by nature.<br>
+            <span class="gradient-text">Creator by choice.</span>
+          </h2>
+        </div>
+
+        <div class="about-copy">
+
+          <p>
+            I'm Grace, a student at BYU–Idaho interested
+            in web development and creating things that
+            make people's lives a little easier.
+          </p>
+
+          <p>
+            I enjoy the process of taking an idea,
+            figuring out how it should work, and bringing
+            it together with code and design. I'm always
+            learning something new and looking for the next
+            problem to solve.
+          </p>
+
+          <div class="about-stamp">
+            <span>✳</span>
+            <small>LEARN<br>MAKE<br>REPEAT</small>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+
+    <section class="skills-section section-wrap" id="skills">
+
+      <div class="section-heading">
+
+        <div>
+          <div class="eyebrow">03 / MY TOOLKIT</div>
+          <h2>What I work <span class="gradient-text">with.</span></h2>
+        </div>
+
+        <p>
+          The tools and skills I'm building as I grow as a developer.
+        </p>
+
+      </div>
+
+
+      <div class="skills-grid">
+
+        <div class="skill-item">
+          <span class="skill-icon html-icon">5</span>
+          <div>
+            <strong>HTML</strong>
+            <small>Structure & accessibility</small>
+          </div>
+          <span class="skill-arrow">↗</span>
+        </div>
+
+        <div class="skill-item">
+          <span class="skill-icon css-icon">✳</span>
+          <div>
+            <strong>CSS</strong>
+            <small>Styling & responsive layouts</small>
+          </div>
+          <span class="skill-arrow">↗</span>
+        </div>
+
+        <div class="skill-item">
+          <span class="skill-icon js-icon">JS</span>
+          <div>
+            <strong>JavaScript</strong>
+            <small>Interactivity & functionality</small>
+          </div>
+          <span class="skill-arrow">↗</span>
+        </div>
+
+        <div class="skill-item">
+          <span class="skill-icon git-icon">⌘</span>
+          <div>
+            <strong>Git & GitHub</strong>
+            <small>Version control & publishing</small>
+          </div>
+          <span class="skill-arrow">↗</span>
+        </div>
+
+        <div class="skill-item">
+          <span class="skill-icon design-icon">◈</span>
+          <div>
+            <strong>Web Design</strong>
+            <small>Visual layout & user experience</small>
+          </div>
+          <span class="skill-arrow">↗</span>
+        </div>
+
+        <div class="skill-item">
+          <span class="skill-icon learn-icon">✦</span>
+          <div>
+            <strong>Always learning</strong>
+            <small>New tools, ideas & techniques</small>
+          </div>
+          <span class="skill-arrow">↗</span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section section-wrap" id="contact">
+
+      <div class="contact-panel">
+
+        <div class="eyebrow">04 / WHAT'S NEXT?</div>
+
+        <h2>
+          Have an idea?<br>
+          <span class="gradient-text">Let's make it real.</span>
+        </h2>
+
+        <p>
+          I'm always happy to connect, learn,
+          and talk about creative projects.
+        </p>
+
+        <a class="button button-light"
+          href="mailto:your.email@example.com">
+          Get in touch ↗
+        </a>
+
+        <div class="contact-decoration">✳</div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer section-wrap">
+
+    <a class="brand" href="#home">
+      <span class="brand-mark">G<span>.</span></span>
+      <span>GRACE OTTOSEN</span>
+    </a>
+
+    <span>DESIGNED & BUILT WITH CURIOSITY</span>
+
+    <a href="#home">BACK TO TOP ↑</a>
+
+  </footer>
+
+
+  <!-- PROJECT POPUP -->
+
+  <div class="modal" id="project-modal" aria-hidden="true">
+
+    <div class="modal-backdrop" data-close></div>
+
+    <div class="modal-card" role="dialog" aria-modal="true">
+
+      <button class="modal-close" aria-label="Close" data-close>×</button>
+
+      <div class="eyebrow" id="modal-kicker">PROJECT DETAILS</div>
+
+      <h2 id="modal-title">Project title</h2>
+
+      <p id="modal-description"></p>
+
+      <div class="modal-meta">
+        <span>WHAT I PRACTICED</span>
+        <strong id="modal-skills"></strong>
+      </div>
+
+      <p class="modal-hint">
+        Add your live project or GitHub URL to this card when you're ready to share it.
+      </p>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
